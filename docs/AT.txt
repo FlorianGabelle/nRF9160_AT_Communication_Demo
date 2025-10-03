@@ -1,0 +1,179 @@
+// Request manufacturer identification (returns vendor name, e.g., "Nordic Semiconductor ASA")
+> AT+CGMI
+
+// Request hardware version string of the nRF9160 SiP
+> AT%HWVERSION
+
+// Request International Mobile Equipment Identity (IMEI)
+> AT+CGSN=1
+
+// Request modem firmware revision identification
+> AT+CGMR
+
+// Set modem to full functional mode (LTE/GNSS active per %XSYSTEMMODE)
+> AT+CFUN=1
+
+// Enable connectivity statistics notifications
+> AT%XCONNSTAT=1
+
+// Read current connectivity statistics
+> AT%XCONNSTAT?
+
+// Enable detailed error reporting (+CME ERROR codes)
+> AT+CMEE=1
+
+// Enable UICC (SIM card) state notifications
+> AT%XSIM=1
+
+// Enable unsolicited network registration status notifications
+> AT+CEREG=5
+
+// Enable modem domain event notifications (e.g., search status, detach, etc.)
+> AT%MDMEV=1
+
+// Enable periodic signal quality notifications
+> AT%CESQ=1
+
+// Request IMEI again
+> AT+CGSN=1
+
+// Request model identification of the nRF9160 SiP
+> AT+CGMM
+
+// Query current CS/PS mode configuration (Circuit-Switched / Packet-Switched)
+> AT+CEMODE?
+
+// Query current mobile termination error reporting setting
+> AT+CMEE?
+
+// Query network error code reporting setting
+> AT+CNEC?
+
+// Query packet domain event reporting configuration
+> AT+CGEREP?
+
+// Configure indicator control (unsolicited service indicators)
+> AT+CIND=1,1,1
+
+// Set PLMN selection format: numeric (2) and automatic/manual mode control (3)
+> AT+COPS=3,2
+
+// Query defined PDP context settings
+> AT+CGDCONT?
+
+// Query PDP context activation state
+> AT+CGACT?
+
+// Request current signal quality metrics (RSSI, RSRP, etc.)
+> AT+CESQ
+
+// Query current SIM state
+> AT%XSIM?
+
+// Query SIM PIN status
+> AT+CPIN?
+
+// Request IMSI (International Mobile Subscriber Identity)
+> AT+CIMI
+
+// Enable network error code notifications (bitmask 24 = LTE + EPS)
+> AT+CNEC=24
+
+// Request extended error report for the last operation
+> AT+CEER
+
+// Enable packet domain event notifications (e.g., PDN activation, deactivation)
+> AT+CGEREP=1
+
+// Enable external power-off warning notification with 30 s warning period
+> AT%XPOFWARN=1,30
+
+// Enable battery voltage low-level notifications
+> AT%XVBATLVL=1
+
+// Request manufacturer identification again
+> AT+CGMI
+
+// Request modem firmware revision again
+> AT+CGMR
+
+// Request serial number (IMEI) again
+> AT+CGSN
+
+// Request unique UUID of current modem build
+> AT%XMODEMUUID
+
+// Query current data profile index used for network connection
+> AT%XDATAPRFL?
+
+// Query current network registration status
+> AT+CEREG?
+
+// Query current functional mode
+> AT+CFUN?
+
+// Enable signal quality notification
+> AT%CESQ=1
+
+// Enable signaling connection status notifications
+> AT+CSCON=1
+
+// Query current signaling connection status
+> AT+CSCON?
+
+// Query current device activity status
+> AT+CPAS
+
+// Query eDRX configuration and current dynamic settings
+> AT+CEDRXRDP
+
+// Enable network time notifications
+> AT%XTIME=1
+
+// Evaluate and report connection parameters (e.g., RSRP, RSRQ, SINR)
+> AT%CONEVAL
+
+// Query supported LTE frequency bands
+> AT%XCBAND=?
+
+// Query currently active LTE band
+> AT%XCBAND
+
+// Request hardware version string again
+> AT%HWVERSION
+
+// Enable modem trace output with type 1 and verbosity level 2
+> AT%XMODEMTRACE=1,2
+
+// Query current system mode configuration (LTE-M, NB-IoT, GNSS)
+> AT%XSYSTEMMODE?
+
+// Request ICCID (SIM card unique ID)
+> AT%XICCID
+
+// Query extra TX power reduction setting
+> AT%XEMPR?
+
+// Query defined PDP contexts again
+> AT+CGDCONT?
+
+// Query current operator selection state
+> AT+COPS?
+
+// Request current modem parameters (cell info, EARFCN, etc.)
+> AT%XMONITOR
+
+// Query remaining retry attempts for SIM PIN
+> AT+CPINR="SIM PIN"
+
+// Query remaining retry attempts for SIM PIN2
+> AT+CPINR="SIM PIN2"
+
+// Query remaining retry attempts for SIM PUK
+> AT+CPINR="SIM PUK"
+
+// Query remaining retry attempts for SIM PUK2
+> AT+CPINR="SIM PUK2"
+
+// Query current UICC state again
+> AT%XSIM?
